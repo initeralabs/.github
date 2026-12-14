@@ -1,3 +1,3 @@
 # Initera Labs, LLC
 
-Welcome to our GitHub!¡
+Welcome to our GitHub!
