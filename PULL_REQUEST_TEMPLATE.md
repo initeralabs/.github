@@ -16,7 +16,7 @@
 
 ## Checklist
 
-- [] Code has been self-reviewed
-- [] Tests have been added or updated
-- [] Documentation has been updated, if applicable
-- [] No secrets or sensitive information included
+- [ ] Code has been self-reviewed
+- [ ] Tests have been added or updated
+- [ ] Documentation has been updated, if applicable
+- [ ] No secrets or sensitive information included
